@@ -1,56 +1,77 @@
-# Hi, I'm Svetoslav 👋
+<div align="center">
 
-Backend-oriented Full Stack Developer | PHP, Laravel, Next.js, TypeScript, Docker, Cloudflare
+# Hi, I'm Svetoslav Dichkov
 
-I build production-oriented web applications using:
+### Backend Developer | TypeScript, PostgreSQL & Docker
 
-* PHP & Laravel
-* TypeScript, React & Next.js
-* Docker & Linux
-* REST APIs & PostgreSQL
-* CI/CD & cloud deployment
+I build production-oriented web applications with reliable backends,<br>
+clean data models, payments, queues, testing, and maintainable deployments.
 
-Currently focused on:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/svetoslav-dichkov/)
+[![Portfolio](https://img.shields.io/badge/Projects-Explore-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Svetoslav-Dev?tab=repositories)
 
-* scalable backend systems
-* full-stack architecture
-* DevOps & infrastructure
-* production-ready applications
-
----
+</div>
 
 ## Featured Projects
 
-### VoidforgeStore
+### 🛒 [VoidForgeStore](https://github.com/Svetoslav-Dev/Voidforge)
 
-Laravel e-commerce storefront featuring:
+Laravel e-commerce platform with Stripe and PayPal payments, queued emails,
+PDF invoices, customer accounts, admin tooling, and Docker deployment.
 
-* Stripe & PayPal integration
-* Dockerized infrastructure
-* admin dashboard
-* queued order processing
-* PDF invoice generation
-
-🔗 Repository: https://github.com/Svetoslav-Dev/Voidforge <br>
-🔗 Demo currently offline
+![Demo](https://img.shields.io/badge/Demo-Offline-6B7280?style=flat-square)
+[![Source](https://img.shields.io/badge/Source-Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Svetoslav-Dev/Voidforge)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ---
 
-### WC3 Matchup Guide
+### ⚔️ [WC3 Matchup Guide](https://github.com/Svetoslav-Dev/wc3-matchup-guide)
 
-Full-stack strategy platform with shared web/mobile architecture built using:
+Full-stack strategy platform with authentication, favorites, community builds,
+admin tools, image uploads, automated tests, and deployment checks.
 
-* Next.js
-* PostgreSQL
-* Drizzle ORM
-* JWT authentication
-* GitHub Actions CI/CD
-* Vercel
-* Neon
-* Expo
+[![Web App](https://img.shields.io/badge/Web_App-Visit-22C55E?style=flat-square&logo=vercel&logoColor=white)](https://wc3-matchup-guide-web.vercel.app/)
+[![Mobile App](https://img.shields.io/badge/Mobile_App-Visit-4630EB?style=flat-square&logo=expo&logoColor=white)](https://wc3-matchup-guide-mobile.vercel.app/)
+[![Source](https://img.shields.io/badge/Source-Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Svetoslav-Dev/wc3-matchup-guide)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-Includes mobile client support and admin CMS.
+---
 
-🔗 Web: https://wc3-matchup-guide-web.vercel.app/ <br>
-🔗 Mobile: https://wc3-matchup-guide-mobile.vercel.app/ <br>
-🔗 Repository: https://github.com/Svetoslav-Dev/wc3-matchup-guide
+### 🚀 [DeployForge](https://github.com/Svetoslav-Dev/DeployForge)
+
+Deployment tooling project exploring repeatable, understandable, and
+verifiable operational workflows.
+
+[![Source](https://img.shields.io/badge/Source-Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Svetoslav-Dev/DeployForge)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![DevOps](https://img.shields.io/badge/DevOps-0A0A0A?style=flat-square&logo=githubactions&logoColor=white)
+
+## Core Toolkit
+
+<div align="center">
+
+### Backend & Data
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+
+### Frontend & Infrastructure
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+
+</div>
+
+## Engineering Focus
+
+`Backend systems` · `Database design` · `Payments` · `Background jobs` ·
+`Automated testing` · `CI/CD` · `Production deployment`
