@@ -1,5 +1,3 @@
-<div align="center">
-
 # Hi, I'm Svetoslav Dichkov
 
 ### Backend Developer | TypeScript, PostgreSQL & Docker
@@ -9,8 +7,6 @@ clean data models, payments, queues, testing, and maintainable deployments.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/svetoslav-dichkov/)
 [![Portfolio](https://img.shields.io/badge/Projects-Explore-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Svetoslav-Dev?tab=repositories)
-
-</div>
 
 ## Featured Projects
 
@@ -52,8 +48,6 @@ verifiable operational workflows.
 
 ## Core Toolkit
 
-<div align="center">
-
 ### Backend & Data
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
@@ -68,8 +62,6 @@ verifiable operational workflows.
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-
-</div>
 
 ## Engineering Focus
 
