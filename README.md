@@ -37,14 +37,18 @@ admin tools, image uploads, automated tests, and deployment checks.
 
 ---
 
-### 🚀 [DeployForge](https://github.com/Svetoslav-Dev/DeployForge)
+### 📬 [MailForge](https://github.com/Svetoslav-Dev/MailForge)
 
-Deployment tooling project exploring repeatable, understandable, and
-verifiable operational workflows.
+[![Source](https://img.shields.io/badge/Source-Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Svetoslav-Dev/MailForge)
 
-[![Source](https://img.shields.io/badge/Source-Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Svetoslav-Dev/DeployForge)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![DevOps](https://img.shields.io/badge/DevOps-0A0A0A?style=flat-square&logo=githubactions&logoColor=white)
+---
+
+### 📚 Bookarnik
+
+Local-first Flutter reading journal for tracking books, ratings, reviews, pages, genres, favorites, and reading progress.
+Stores data and cover thumbnails on-device with SQLite, supports four languages, and offers optional Open Library lookup.
+
+[Download testing APK](https://svetoslav-dev.github.io/Bookarnik-downloads/)
 
 ## Core Toolkit
 
