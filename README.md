@@ -37,9 +37,17 @@ admin tools, image uploads, automated tests, and deployment checks.
 
 ---
 
-### 📬 [MailForge](https://github.com/Svetoslav-Dev/MailForge)
+### ✉️ [MailForge](https://github.com/Svetoslav-Dev/MailForge)
 
 [![Source](https://img.shields.io/badge/Source-Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Svetoslav-Dev/MailForge)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+Production-inspired email campaign platform with FastAPI, PostgreSQL, Redis, JWT authentication, CSV contact imports, a
+dedicated Python worker, Resend delivery, retry handling, delivery tracking, Docker deployment, and automated testing.
 
 ---
 
@@ -49,6 +57,9 @@ Local-first Flutter reading journal for tracking books, ratings, reviews, pages,
 Stores data and cover thumbnails on-device with SQLite, supports four languages, and offers optional Open Library lookup.
 
 [Download testing APK](https://svetoslav-dev.github.io/Bookarnik-downloads/)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
 ## Core Toolkit
 
