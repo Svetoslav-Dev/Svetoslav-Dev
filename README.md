@@ -1,6 +1,6 @@
 # Hi, I'm Svetoslav Dichkov
 
-### Backend Developer | TypeScript, PostgreSQL & Docker
+### Backend Developer
 
 I build production-oriented web applications with reliable backends,<br>
 clean data models, payments, queues, testing, and maintainable deployments.
